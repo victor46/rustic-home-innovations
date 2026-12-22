@@ -15,7 +15,11 @@ Live site (GitHub Pages): https://victor46.github.io/rustic-home-innovations/
 
 ## Deploy
 
-Every push to `main` runs `.github/workflows/deploy-pages.yml`, which publishes the `docs/` folder to GitHub Pages.
+Every push to `main` runs `.github/workflows/deploy-pages.yml`, which enables GitHub Pages if needed and publishes the `docs/` folder.
+
+If a first run still cannot enable Pages (GitHub sometimes requires a repo-owner click), open
+[Settings → Pages](https://github.com/victor46/rustic-home-innovations/settings/pages),
+set **Source** to **GitHub Actions**, then re-run the failed workflow. Later commits to `main` deploy on their own.
 
 Source of the site: `docs/`
 
