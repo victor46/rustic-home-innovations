@@ -2,7 +2,7 @@
 
 Public website for [Rustic Home Innovations](https://www.facebook.com/RusticInnovationsInc), a Roanoke Valley contractor specializing in kitchens, bathrooms, decks, porches, additions, whole-home remodels, framing, electrical, and HVAC.
 
-Live site (GitHub Pages): https://victor46.github.io/rustic-home-innovations/
+Live site: https://victor46.github.io/rustic-home-innovations/
 
 ## What this site includes
 
@@ -15,17 +15,7 @@ Live site (GitHub Pages): https://victor46.github.io/rustic-home-innovations/
 
 ## Deploy
 
-Every push to `main` runs `.github/workflows/deploy-pages.yml`, which copies `docs/` to the `gh-pages` branch.
-
-GitHub does not let an integration token turn Pages on the first time. One owner click is required:
-
-1. Open [Settings → Pages](https://github.com/victor46/rustic-home-innovations/settings/pages)
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**
-3. Set **Branch** to `gh-pages` and the folder to `/ (root)`, then Save
-
-After that, every new commit on `main` updates `gh-pages` and GitHub Pages rebuilds automatically. Live URL: https://victor46.github.io/rustic-home-innovations/
-
-Source of the site: `docs/`
+The site lives at the repository root on `main`. GitHub Pages is set to deploy from `main` `/`, so every push to `main` republishes automatically. `main` is the only long-lived branch.
 
 ## Security
 
@@ -44,7 +34,7 @@ GitHub Pages cannot set HTTP security headers such as `X-Frame-Options`. The CSP
 ## Local preview
 
 ```bash
-python3 -m http.server 8080 --directory docs
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
 Then open http://127.0.0.1:8080/
