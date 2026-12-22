@@ -148,6 +148,29 @@
     if (src.indexOf(allowed) !== 0) {
       frame.removeAttribute("src");
       fallback.classList.add("is-visible");
+      return;
+    }
+
+    var wrap = frame.parentElement;
+    var width = 500;
+    if (wrap && wrap.clientWidth) {
+      width = Math.max(180, Math.min(500, wrap.clientWidth));
+    }
+    var height = 900;
+    var next =
+      allowed +
+      "?href=" +
+      encodeURIComponent("https://www.facebook.com/RusticInnovationsInc") +
+      "&tabs=timeline&width=" +
+      width +
+      "&height=" +
+      height +
+      "&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true";
+    frame.setAttribute("width", String(width));
+    frame.setAttribute("height", String(height));
+    frame.style.height = height + "px";
+    if (src !== next) {
+      frame.setAttribute("src", next);
     }
   }
 

@@ -1,14 +1,14 @@
 :root {
-  --night: #0c0b0a;
-  --ink: #141210;
-  --panel: #1c1916;
-  --gold: #d4a017;
-  --gold-soft: #e8c56a;
-  --bone: #e8dfd0;
-  --stone: #cfc4b3;
-  --muted: #b7ad9e;
-  --line: rgba(232, 223, 208, 0.12);
-  --shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+  --night: #110d09;
+  --ink: #1c1610;
+  --panel: #2a2118;
+  --gold: #c4963a;
+  --gold-soft: #e8d09a;
+  --bone: #f0e6d6;
+  --stone: #d4c4ae;
+  --muted: #b8a894;
+  --line: rgba(232, 214, 180, 0.16);
+  --shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
   --radius: 18px;
   --max: 1180px;
   --header-h: 82px;
@@ -23,15 +23,38 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 12px);
+  background: var(--night);
 }
 
 body {
   margin: 0;
   color: var(--bone);
-  background: var(--night);
+  background: transparent;
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   line-height: 1.65;
   min-height: 100%;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("../images/framing.jpg");
+  background-size: cover;
+  background-position: center top;
+  opacity: 0.1;
+  filter: saturate(0.55) sepia(0.2);
+}
+
+.site-header,
+main,
+.site-footer,
+.mobile-dock {
+  position: relative;
+  z-index: 1;
 }
 
 img {
@@ -76,7 +99,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(12, 11, 10, 0.88);
+  background: rgba(17, 13, 9, 0.9);
   color: var(--bone);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
@@ -190,9 +213,7 @@ a:hover {
   align-items: center;
   overflow: hidden;
   color: #fff;
-  background:
-    radial-gradient(circle at 80% 20%, rgba(212, 160, 23, 0.12), transparent 36%),
-    var(--night);
+  background: radial-gradient(circle at 80% 20%, rgba(196, 150, 58, 0.14), transparent 36%);
 }
 
 .hero-split-inner {
@@ -228,9 +249,8 @@ a:hover {
 
 .page-hero {
   background:
-    radial-gradient(ellipse at 8% 0%, rgba(212, 160, 23, 0.18), transparent 46%),
-    radial-gradient(ellipse at 90% 120%, rgba(212, 160, 23, 0.08), transparent 40%),
-    var(--ink);
+    radial-gradient(ellipse at 8% 0%, rgba(196, 150, 58, 0.18), transparent 46%),
+    radial-gradient(ellipse at 90% 120%, rgba(196, 150, 58, 0.08), transparent 40%);
   border-bottom: 1px solid var(--line);
 }
 
@@ -347,7 +367,7 @@ h1 {
 }
 
 .trust {
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.45);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   padding: 1.4rem 0;
@@ -377,11 +397,11 @@ section {
 }
 
 .band-dark {
-  background: var(--night);
+  background: rgba(17, 13, 9, 0.28);
 }
 
 .band-panel {
-  background: var(--panel);
+  background: rgba(42, 33, 24, 0.42);
 }
 
 .section-head {
@@ -458,7 +478,7 @@ section {
 }
 
 .service-card {
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.86);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
@@ -549,7 +569,7 @@ section {
   display: grid;
   grid-template-columns: 1.25fr 0.9fr;
   gap: 0;
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.86);
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -699,7 +719,7 @@ section {
 
 .review {
   margin: 0;
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.86);
   border-radius: var(--radius);
   padding: 1.3rem;
   border: 1px solid var(--line);
@@ -727,7 +747,7 @@ section {
 .contact-grid,
 .split {
   display: grid;
-  grid-template-columns: 1fr 500px;
+  grid-template-columns: minmax(0, 1fr) 500px;
   gap: 2rem;
   align-items: start;
 }
@@ -742,15 +762,16 @@ section {
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 0;
-  width: 100%;
-  max-width: 500px;
+  width: 500px;
+  max-width: 100%;
+  flex-shrink: 0;
   overflow: hidden;
+  justify-self: end;
 }
 
 .fb-frame {
   width: 100%;
-  max-width: 100%;
-  height: 700px;
+  height: 900px;
   border: 0;
   overflow: hidden;
   border-radius: 10px;
@@ -768,7 +789,7 @@ section {
 
 .contact-card,
 .estimate-form {
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.88);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 1.5rem;
@@ -852,7 +873,7 @@ section {
 }
 
 .site-footer {
-  background: #080706;
+  background: rgba(10, 8, 6, 0.78);
   color: var(--stone);
   padding: 2.6rem 0 6rem;
   border-top: 1px solid var(--line);
@@ -949,9 +970,7 @@ section {
 }
 
 .cta-band {
-  background:
-    linear-gradient(90deg, rgba(12, 11, 10, 0.55), rgba(12, 11, 10, 0.72)),
-    var(--ink);
+  background: rgba(28, 22, 16, 0.5);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -960,15 +979,22 @@ section {
   overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.45);
   padding: 0.9rem 0;
 }
 
 .ticker-track {
   display: flex;
-  gap: 2.4rem;
   width: max-content;
-  animation: ticker 36s linear infinite;
+  animation: ticker 48s linear infinite;
+}
+
+.ticker-group {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  padding-right: 2.4rem;
+  flex-shrink: 0;
   white-space: nowrap;
 }
 
@@ -1011,7 +1037,7 @@ section {
 }
 
 .spec-card {
-  background: var(--ink);
+  background: rgba(28, 22, 16, 0.86);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.3rem;
@@ -1028,7 +1054,7 @@ section {
 }
 
 .quote-band {
-  background: var(--night);
+  background: rgba(17, 13, 9, 0.25);
 }
 
 .quote-band blockquote {
@@ -1057,6 +1083,17 @@ section {
   object-fit: cover;
   object-position: top center;
   border-radius: 18px;
+}
+
+@media (max-width: 1120px) {
+  .facebook-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fb-frame-wrap {
+    justify-self: start;
+    width: min(500px, 100%);
+  }
 }
 
 @media (max-width: 980px) {
@@ -1104,10 +1141,6 @@ section {
   .header-phone {
     display: none;
   }
-
-  .fb-frame-wrap {
-    max-width: 500px;
-  }
 }
 
 @media (max-width: 760px) {
@@ -1119,7 +1152,7 @@ section {
     display: none;
     position: absolute;
     inset: var(--header-h) 0 auto 0;
-    background: var(--night);
+    background: rgba(17, 13, 9, 0.96);
     padding: 1rem;
     border-bottom: 1px solid var(--line);
   }
@@ -1163,7 +1196,7 @@ section {
     bottom: 0;
     z-index: 40;
     padding: 0.7rem 0.9rem calc(0.7rem + env(safe-area-inset-bottom));
-    background: rgba(12, 11, 10, 0.94);
+    background: rgba(17, 13, 9, 0.94);
     border-top: 1px solid var(--line);
   }
 
@@ -1190,5 +1223,16 @@ section {
     width: auto;
     white-space: normal;
     justify-content: center;
+  }
+
+  .ticker-group:last-child {
+    display: none;
+  }
+
+  .ticker-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-right: 0;
+    white-space: normal;
   }
 }
