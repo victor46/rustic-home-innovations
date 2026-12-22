@@ -7,7 +7,8 @@ Live site: https://victor46.github.io/rustic-home-innovations/
 ## What this site includes
 
 - Services taken from the public Facebook about text, posts, albums, and reviews
-- Featured recent work from 2026 (open-concept kitchen, whole-home exterior, sage kitchen and laundry)
+- Featured recent work from 2026 (open-concept kitchen, whole-home exterior, sage kitchen and laundry, baths)
+- Case studies, process, services, gallery, reviews, and a free-estimate page
 - Gallery of project photos reused from the public Facebook page
 - Previous work: additions, custom-home framing, furniture, decks, and systems
 - Official Facebook Page plugin so new posts appear on the site automatically
@@ -15,7 +16,7 @@ Live site: https://victor46.github.io/rustic-home-innovations/
 
 ## Deploy
 
-The site lives at the repository root on `main`. GitHub Pages is set to deploy from `main` `/`, so every push to `main` republishes automatically. `main` is the only long-lived branch.
+The site lives at the repository root on `main` as a multi-page static site (home, work, project case studies, services, process, gallery, about, reviews, contact). GitHub Pages deploys from `main` `/`, so every push to `main` republishes automatically.
 
 ## Security
 

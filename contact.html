@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://www.facebook.com; connect-src 'none'; object-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="color-scheme" content="dark">
+    <title>Free Estimate | Rustic Home Innovations</title>
+    <meta name="description" content="Request a free in-home estimate. Call (540) 759-1088 or email rusticroanoke@gmail.com.">
+    <link rel="canonical" href="https://victor46.github.io/rustic-home-innovations/contact.html">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/logo.jpg">
+    <meta property="og:title" content="Free Estimate">
+    <meta property="og:description" content="Request a free in-home estimate. Call (540) 759-1088 or email rusticroanoke@gmail.com.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://victor46.github.io/rustic-home-innovations/contact.html">
+    <meta property="og:image" content="https://victor46.github.io/rustic-home-innovations/images/kitchen-sage.jpg">
+    <link rel="stylesheet" href="css/styles.css">
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.jpg" width="52" height="52" alt="Rustic Home Innovations logo">
+          <span class="brand-name">
+            <strong>RUSTIC</strong>
+            <span>Home Innovations</span>
+          </span>
+        </a>
+        <a class="header-phone" href="tel:+15407591088">(540) 759-1088</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="work.html">Our work</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a class="nav-cta" href="contact.html" aria-current="page">Free estimate</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap page-hero-inner">
+          <div class="page-hero-copy">
+            <p class="eyebrow">Let’s build it</p>
+            <h1>Free in-home estimates.</h1>
+            <p class="lede">Call, email, or send a request. The form opens your own email app — nothing is stored on this website.</p>
+            <div class="hero-actions"><a class="btn btn-primary" href="tel:+15407591088">Call (540) 759-1088</a></div>
+          </div>
+          <figure class="page-hero-shot">
+            <img src="images/kitchen-open-2.jpg" alt="Kitchen island" width="800" height="600">
+          </figure>
+        </div>
+      </section>
+
+      <section class="band-dark" id="form">
+        <div class="wrap contact-grid">
+          <div class="contact-card">
+            <p class="eyebrow">Reach us</p>
+            <h2>We will come to the house.</h2>
+            <ul class="contact-list">
+              <li><strong>Phone:</strong> <a href="tel:+15407591088">(540) 759-1088</a></li>
+              <li><strong>Email:</strong> <a href="mailto:rusticroanoke@gmail.com">rusticroanoke@gmail.com</a></li>
+              <li><strong>Based in:</strong> Roanoke / Salem, Virginia</li>
+              <li><strong>Facebook:</strong> <a href="https://www.facebook.com/RusticInnovationsInc" rel="noopener noreferrer">RusticInnovationsInc</a></li>
+            </ul>
+            <p class="muted">Service area</p>
+            <div class="areas">
+              <span>Roanoke</span><span>Salem</span><span>Botetourt</span><span>Blacksburg</span><span>Christiansburg</span><span>Lynchburg</span><span>Smith Mountain Lake</span><span>Hardy</span><span>Blue Ridge</span><span>Union Hall</span>
+            </div>
+          </div>
+          <form class="estimate-form" id="estimate-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required>
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" required>
+            <label for="email">Email (optional)</label>
+            <input id="email" name="email" type="email" maxlength="120" autocomplete="email">
+            <label for="project">Project type</label>
+            <select id="project" name="project" required>
+              <option value="">Select one</option>
+              <option value="Kitchen">Kitchen</option>
+              <option value="Bathroom">Bathroom</option>
+              <option value="Deck or porch">Deck or porch</option>
+              <option value="Addition">Addition</option>
+              <option value="Whole-home remodel">Whole-home remodel</option>
+              <option value="Custom build">Custom build</option>
+              <option value="Repair or other">Repair or other</option>
+            </select>
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" maxlength="1500" placeholder="What are you hoping to change?"></textarea>
+            <label class="hp" for="company_website">Company website</label>
+            <input class="hp" id="company_website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+            <button class="btn btn-primary" type="submit">Send estimate request</button>
+            <p class="form-note" id="form-note" role="status"></p>
+            <p class="tiny">Submitting opens a mail draft to rusticroanoke@gmail.com on your device.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <img src="images/logo.jpg" width="64" height="64" alt="Rustic Home Innovations">
+          <p>Rustic Home Innovations, LLC. Kitchens, baths, decks, additions, and whole-home remodels across the Roanoke Valley.</p>
+          <p class="tiny">Photos from the public Facebook page for this business. Free in-home estimates.</p>
+        </div>
+        <div>
+          <p><a href="work.html">Our work</a></p>
+          <p><a href="services.html">Services</a></p>
+          <p><a href="process.html">How we work</a></p>
+          <p><a href="gallery.html">Gallery</a></p>
+        </div>
+        <div>
+          <p><a href="about.html">About &amp; Facebook</a></p>
+          <p><a href="reviews.html">Reviews</a></p>
+          <p><a href="contact.html">Free estimate</a></p>
+          <p><a href="tel:+15407591088">(540) 759-1088</a></p>
+          <p><a href="mailto:rusticroanoke@gmail.com">rusticroanoke@gmail.com</a></p>
+          <p class="tiny">© <span id="year">2026</span> Rustic Home Innovations</p>
+        </div>
+      </div>
+    </footer>
+    <div class="mobile-dock">
+      <a class="btn btn-ghost" href="tel:+15407591088">Call</a>
+      <a class="btn btn-primary" href="contact.html">Free estimate</a>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

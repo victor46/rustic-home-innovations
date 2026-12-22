@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://victor46.github.io/rustic-home-innovations/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/work.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/project-kitchen.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/project-glowup.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/project-sage.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/project-additions.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/project-baths.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/services.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/process.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/gallery.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/about.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/reviews.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://victor46.github.io/rustic-home-innovations/contact.html</loc><changefreq>weekly</changefreq></url>
 </urlset>

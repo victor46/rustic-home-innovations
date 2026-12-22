@@ -5,6 +5,15 @@
   var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var PHONE_PATTERN = /^[0-9+().\-\s]{7,20}$/;
   var CONTACT_EMAIL = "rusticroanoke@gmail.com";
+  var PROJECT_PRESETS = {
+    kitchen: "Kitchen",
+    bathroom: "Bathroom",
+    deck: "Deck or porch",
+    addition: "Addition",
+    wholehome: "Whole-home remodel",
+    custom: "Custom build",
+    repair: "Repair or other"
+  };
 
   function $(selector, root) {
     return (root || document).querySelector(selector);
@@ -139,18 +148,7 @@
     if (src.indexOf(allowed) !== 0) {
       frame.removeAttribute("src");
       fallback.classList.add("is-visible");
-      return;
     }
-
-    window.setTimeout(function () {
-      try {
-        if (!frame.contentWindow) {
-          fallback.classList.add("is-visible");
-        }
-      } catch (err) {
-        // Cross-origin access is expected for a healthy Facebook embed.
-      }
-    }, 8000);
   }
 
   function initForm() {
@@ -158,6 +156,13 @@
     var note = $("#form-note");
     if (!form) {
       return;
+    }
+
+    var params = new URLSearchParams(window.location.search);
+    var preset = PROJECT_PRESETS[String(params.get("project") || "").toLowerCase()];
+    var select = form.elements.namedItem("project");
+    if (preset && select) {
+      select.value = preset;
     }
 
     form.addEventListener("submit", function (event) {
@@ -209,15 +214,14 @@
         message || "(no additional details)"
       ].join("\n");
 
-      var mailto =
+      window.location.assign(
         "mailto:" +
-        CONTACT_EMAIL +
-        "?subject=" +
-        encodeURIComponent(subject) +
-        "&body=" +
-        encodeURIComponent(body);
-
-      window.location.assign(mailto);
+          CONTACT_EMAIL +
+          "?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" +
+          encodeURIComponent(body)
+      );
       if (note) {
         note.textContent = "Your email app should open with the estimate request. If it does not, call (540) 759-1088 or email rusticroanoke@gmail.com.";
         note.classList.add("is-ok");
