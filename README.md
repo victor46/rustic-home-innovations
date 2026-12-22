@@ -15,11 +15,15 @@ Live site (GitHub Pages): https://victor46.github.io/rustic-home-innovations/
 
 ## Deploy
 
-Every push to `main` runs `.github/workflows/deploy-pages.yml`, which enables GitHub Pages if needed and publishes the `docs/` folder.
+Every push to `main` runs `.github/workflows/deploy-pages.yml`, which copies `docs/` to the `gh-pages` branch.
 
-If a first run still cannot enable Pages (GitHub sometimes requires a repo-owner click), open
-[Settings → Pages](https://github.com/victor46/rustic-home-innovations/settings/pages),
-set **Source** to **GitHub Actions**, then re-run the failed workflow. Later commits to `main` deploy on their own.
+GitHub does not let an integration token turn Pages on the first time. One owner click is required:
+
+1. Open [Settings → Pages](https://github.com/victor46/rustic-home-innovations/settings/pages)
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**
+3. Set **Branch** to `gh-pages` and the folder to `/ (root)`, then Save
+
+After that, every new commit on `main` updates `gh-pages` and GitHub Pages rebuilds automatically. Live URL: https://victor46.github.io/rustic-home-innovations/
 
 Source of the site: `docs/`
 
