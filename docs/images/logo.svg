@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Rustic Home Innovations</title>
+  <desc id="logoDesc">House outline with gold window over the words Rustic Innovations</desc>
+  <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 128 L260 28 L450 128"/>
+  </g>
+  <rect x="228" y="58" width="28" height="38" rx="2" fill="#d4a017"/>
+  <rect x="262" y="58" width="28" height="38" rx="2" fill="#d4a017"/>
+  <text x="260" y="230" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" fill="currentColor" letter-spacing="6">RUSTIC</text>
+  <text x="168" y="292" font-family="Georgia, 'Palatino Linotype', serif" font-size="42" font-style="italic" fill="currentColor">innovations</text>
+  <line x1="318" y1="280" x2="470" y2="280" stroke="currentColor" stroke-width="3"/>
+</svg>

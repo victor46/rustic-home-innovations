@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://victor46.github.io/rustic-home-innovations/sitemap.xml
